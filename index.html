@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>budget hundle </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!-- <div id="all_page"> -->
+    <div id="main_page">  
+    <div id="title_div"> <h1>budget hundle</h1>   </div>
+    <div id="numbers_div"> 
+     <div  class="numbers">  <p>Rest</p>
+            <p id="Rest">0</p></div>
+     <div class="numbers">  <p>spent</p>
+            <p id="spent">0</p></div>
+    <div class="numbers">  <p>total</p>
+            <p id="total">0</p></div>
+
+       </div>
+    <div id="buttons_div"> 
+     <form>  
+          <div id="inside_buttons_div"> 
+<input type="text" id="spent_detail" class="elmnts_of_form" placeholder="Enter the name of spent">
+<input type="number" id="spent_value" placeholder="0.00"   class="elmnts_of_form">
+<select id="spent_type" name="spent_typee"  class="elmnts_of_form" >
+  <option value="food">food</option>
+  <option value="transport">transport</option>
+  <option value="learning">learning</option>
+  <option value="other">other</option>
+</select>
+<button  id="add_spent_btn"   class="elmnts_of_form"> Spent</button>
+     <button  id="default"    type="button"> Default</button>
+
+</div>
+     </form>
+
+       </div>
+    <div id="#list_div"> 
+    <ol id="itemslist">
+      
+          </ol>
+
+
+       </div>
+
+
+      </div>
+      
+
+
+
+ <!-- </div> -->
+
+  <script src="app.js"></script>
+</body>
+</html>
